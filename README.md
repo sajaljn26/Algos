@@ -62,4 +62,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0274-h-index](https://github.com/sajaljn26/Algos/tree/main/0274-h-index/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0058-length-of-last-word](https://github.com/sajaljn26/Algos/tree/main/0058-length-of-last-word/) | Easy |
 <!---LeetCode Topics End-->
