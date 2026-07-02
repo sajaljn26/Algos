@@ -14,6 +14,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sajaljn26/Algos/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sajaljn26/Algos/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0134-gas-station](https://github.com/sajaljn26/Algos/tree/main/0134-gas-station/) | Medium |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sajaljn26/Algos/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0169-majority-element](https://github.com/sajaljn26/Algos/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/sajaljn26/Algos/tree/main/0189-rotate-array/) | Medium |
 | [0274-h-index](https://github.com/sajaljn26/Algos/tree/main/0274-h-index/) | Medium |
@@ -25,6 +26,7 @@
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sajaljn26/Algos/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/sajaljn26/Algos/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/sajaljn26/Algos/tree/main/0125-valid-palindrome/) | Easy |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sajaljn26/Algos/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/sajaljn26/Algos/tree/main/0189-rotate-array/) | Medium |
 | [0392-is-subsequence](https://github.com/sajaljn26/Algos/tree/main/0392-is-subsequence/) | Easy |
 ## Sorting
@@ -77,4 +79,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/sajaljn26/Algos/tree/main/0014-longest-common-prefix/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sajaljn26/Algos/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 <!---LeetCode Topics End-->
