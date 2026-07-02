@@ -5,6 +5,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/sajaljn26/Algos/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sajaljn26/Algos/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/sajaljn26/Algos/tree/main/0027-remove-element/) | Easy |
 | [0055-jump-game](https://github.com/sajaljn26/Algos/tree/main/0055-jump-game/) | Medium |
@@ -65,5 +66,10 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/sajaljn26/Algos/tree/main/0014-longest-common-prefix/) | Easy |
 | [0058-length-of-last-word](https://github.com/sajaljn26/Algos/tree/main/0058-length-of-last-word/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/sajaljn26/Algos/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
