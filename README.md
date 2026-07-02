@@ -26,6 +26,7 @@
 | [0088-merge-sorted-array](https://github.com/sajaljn26/Algos/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/sajaljn26/Algos/tree/main/0125-valid-palindrome/) | Easy |
 | [0189-rotate-array](https://github.com/sajaljn26/Algos/tree/main/0189-rotate-array/) | Medium |
+| [0392-is-subsequence](https://github.com/sajaljn26/Algos/tree/main/0392-is-subsequence/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -54,6 +55,7 @@
 | [0055-jump-game](https://github.com/sajaljn26/Algos/tree/main/0055-jump-game/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sajaljn26/Algos/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sajaljn26/Algos/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0392-is-subsequence](https://github.com/sajaljn26/Algos/tree/main/0392-is-subsequence/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -70,6 +72,7 @@
 | [0014-longest-common-prefix](https://github.com/sajaljn26/Algos/tree/main/0014-longest-common-prefix/) | Easy |
 | [0058-length-of-last-word](https://github.com/sajaljn26/Algos/tree/main/0058-length-of-last-word/) | Easy |
 | [0125-valid-palindrome](https://github.com/sajaljn26/Algos/tree/main/0125-valid-palindrome/) | Easy |
+| [0392-is-subsequence](https://github.com/sajaljn26/Algos/tree/main/0392-is-subsequence/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
