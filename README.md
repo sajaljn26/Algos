@@ -24,6 +24,7 @@
 | [0027-remove-element](https://github.com/sajaljn26/Algos/tree/main/0027-remove-element/) | Easy |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sajaljn26/Algos/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/sajaljn26/Algos/tree/main/0088-merge-sorted-array/) | Easy |
+| [0125-valid-palindrome](https://github.com/sajaljn26/Algos/tree/main/0125-valid-palindrome/) | Easy |
 | [0189-rotate-array](https://github.com/sajaljn26/Algos/tree/main/0189-rotate-array/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -68,6 +69,7 @@
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/sajaljn26/Algos/tree/main/0014-longest-common-prefix/) | Easy |
 | [0058-length-of-last-word](https://github.com/sajaljn26/Algos/tree/main/0058-length-of-last-word/) | Easy |
+| [0125-valid-palindrome](https://github.com/sajaljn26/Algos/tree/main/0125-valid-palindrome/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
