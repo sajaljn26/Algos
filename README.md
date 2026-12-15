@@ -19,6 +19,7 @@
 | [0169-majority-element](https://github.com/sajaljn26/Algos/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/sajaljn26/Algos/tree/main/0189-rotate-array/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/sajaljn26/Algos/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0217-contains-duplicate](https://github.com/sajaljn26/Algos/tree/main/0217-contains-duplicate/) | Easy |
 | [0274-h-index](https://github.com/sajaljn26/Algos/tree/main/0274-h-index/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -37,12 +38,14 @@
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/sajaljn26/Algos/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/sajaljn26/Algos/tree/main/0169-majority-element/) | Easy |
+| [0217-contains-duplicate](https://github.com/sajaljn26/Algos/tree/main/0217-contains-duplicate/) | Easy |
 | [0274-h-index](https://github.com/sajaljn26/Algos/tree/main/0274-h-index/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/sajaljn26/Algos/tree/main/0169-majority-element/) | Easy |
 | [0205-isomorphic-strings](https://github.com/sajaljn26/Algos/tree/main/0205-isomorphic-strings/) | Easy |
+| [0217-contains-duplicate](https://github.com/sajaljn26/Algos/tree/main/0217-contains-duplicate/) | Easy |
 | [0383-ransom-note](https://github.com/sajaljn26/Algos/tree/main/0383-ransom-note/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
